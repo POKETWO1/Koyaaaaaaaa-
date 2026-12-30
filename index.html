@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff6f5"><title>For Koyaaaaaaaa ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--ink:#563b43;--rose:#bd7889;--pink:#f4dfe2;--paper:#fffaf8;--muted:#987b80}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}button,input{font:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:55px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 20%,#f9e5e8 0,transparent 40%),radial-gradient(ellipse at 85% 75%,#f4e6df 0,transparent 38%),#fffaf8}.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:10px;color:var(--rose)}h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(55px,11vw,112px);line-height:.98;margin:18px 0;color:#754d59}h1 em{font-weight:500;color:#bd7889}.subtitle{font-size:14px;color:var(--muted);letter-spacing:.04em}.heart{font-size:25px;color:#c78391;margin:24px}.pill{border:1px solid #d9aeb7;background:#fff9f8;color:#8e5c69;padding:13px 23px;border-radius:99px;cursor:pointer;transition:.2s}.pill:hover{background:#f6e4e7;transform:translateY(-2px)}.float{position:absolute;color:#d9a5ad;opacity:.55;font-size:20px;animation:drift 6s ease-in-out infinite}.f1{top:13%;left:13%}.f2{top:25%;right:15%;animation-delay:1s}.f3{bottom:16%;left:20%;animation-delay:2s}.f4{bottom:22%;right:12%;animation-delay:3s}@keyframes drift{50%{transform:translateY(-15px) rotate(10deg)}}section{padding:90px 22px;max-width:980px;margin:auto}.center{text-align:center}.section-tag{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:var(--rose)}h2{font-size:clamp(34px,6vw,52px);margin:12px 0 16px}.intro{max-width:570px;margin:0 auto;color:var(--muted);line-height:1.9;font-size:14px}.letter-wrap{max-width:650px;margin:38px auto 0;background:#fff;border:1px solid #f0dfe0;padding:clamp(25px,6vw,52px);box-shadow:0 18px 60px #83565b0c;position:relative}.letter-wrap:before{content:'♡';position:absolute;top:15px;right:20px;color:#d49aa5;font-size:22px}.letter{font-family:'Playfair Display',serif;font-size:19px;line-height:1.9;color:#775660;white-space:pre-line}.signature{font-family:'Playfair Display',serif;font-style:italic;color:#bd7889;font-size:23px;margin-top:24px}.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:38px}.memory{min-height:210px;background:#f5e7e6;border:1px solid #edd8da;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}.memory:nth-child(2){background:#f2e9e1}.memory:nth-child(3){background:#f3e4e9}.memory input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.memory img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}.memory .hint{z-index:1;color:#966e78;font-family:'Playfair Display',serif;font-size:18px;pointer-events:none}.memory small{display:block;font:10px 'DM Sans';letter-spacing:.12em;text-transform:uppercase;margin-top:8px}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:680px;margin:35px auto}.reason{border:1px solid #eedbdd;background:#fff;padding:20px;text-align:left;color:#795b63;line-height:1.6;font-size:13px}.reason b{display:block;color:#bd7889;font-family:'Playfair Display',serif;font-size:20px;font-weight:500;margin-bottom:5px}.surprise{background:#f8ebeb;padding:70px 22px;text-align:center}.surprise p{color:#8e6e75;line-height:1.8;max-width:520px;margin:12px auto 25px}.hidden-note{display:none;max-width:560px;margin:25px auto 0;padding:25px;background:#fffaf8;border:1px dashed #d9aab3;font-family:'Playfair Display',serif;font-size:23px;line-height:1.6;color:#865b68}.hidden-note.show{display:block;animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}footer{text-align:center;padding:35px 20px;color:#a7898f;font-size:11px;letter-spacing:.08em}.datebox{margin:30px auto 0;color:#987b80;font-size:12px}.datebox input{border:1px solid #e7cdd1;background:#fffaf8;padding:9px 12px;border-radius:10px;color:#795b63;margin-left:8px}.counter{font-family:'Playfair Display',serif;font-size:25px;color:#a76e7c;margin-top:12px}.petal{position:fixed;top:-20px;pointer-events:none;z-index:5;animation:fall 3.8s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:650px){.memories{grid-template-columns:1fr}.memory{min-height:190px}.reasons{grid-template-columns:1fr}section{padding:70px 22px}.datebox input{display:block;margin:10px auto}}
+
+/* Polished motion and interaction layer */
+:focus-visible{outline:2px solid #bd7889;outline-offset:4px}
+.scroll-progress{position:fixed;z-index:30;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#d9a6b0,#b87587);box-shadow:0 0 10px #d9a6b088}
+.intro-screen{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:22px;background:rgba(255,246,245,.97);backdrop-filter:blur(12px);transition:opacity .8s ease,visibility .8s ease}
+.intro-screen.closed{opacity:0;visibility:hidden;pointer-events:none}
+.intro-card{width:min(100%,440px);padding:40px 28px;text-align:center;border:1px solid #efdadd;background:linear-gradient(145deg,#fffdfb,#fff4f3);box-shadow:0 25px 90px #80525d1c;border-radius:4px;animation:cardIn 1s both}
+.intro-card h2{font-size:clamp(30px,7vw,43px);margin:18px 0 8px}.intro-card p:not(.eyebrow){color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 22px}.intro-sparkle{color:#c88c99;letter-spacing:.3em;margin-bottom:22px;animation:softPulse 2.8s infinite}
+.envelope{width:112px;height:76px;margin:0 auto 26px;position:relative;background:#f0d5d9;border-radius:4px;box-shadow:0 9px 20px #895d681c;overflow:visible}
+.envelope:before,.envelope:after{content:'';position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}.envelope:before{left:0;border-width:38px 56px 0;border-color:#e8c3ca transparent transparent}.envelope:after{right:0;border-width:38px 56px 0;border-color:transparent #e2b8c1 transparent transparent;transform:scaleX(-1)}
+.envelope-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:56px solid transparent;border-right:56px solid transparent;border-top:43px solid #dbaeb8;transform-origin:top;animation:flap 2s 1s ease-in-out infinite alternate;z-index:3}.envelope-heart{position:absolute;z-index:4;left:0;right:0;top:26px;color:#fff;font-size:25px;text-align:center}
+@keyframes flap{to{transform:rotateX(25deg);filter:brightness(1.06)}}@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}@keyframes softPulse{50%{opacity:.55;transform:scale(1.06)}}
+.ambient-hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.ambient-heart{position:absolute;bottom:-35px;color:#d9a5ad;opacity:0;animation:ambientRise linear forwards;text-shadow:0 2px 10px #d9a5ad44}@keyframes ambientRise{10%{opacity:.28}85%{opacity:.2}100%{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+body>header,body>section,body>.surprise,body>footer{position:relative;z-index:1}
+section{content-visibility:auto;contain-intrinsic-size:650px}
+.reveal-on-scroll{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal-on-scroll.visible{opacity:1;transform:none}
+.memory{cursor:zoom-in;transition:transform .35s,box-shadow .35s}.memory:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 16px 35px #80525d18}.memory img{cursor:zoom-in}
+.reason{transition:transform .25s,box-shadow .25s,border-color .25s;cursor:default}.reason:hover{transform:translateY(-3px);box-shadow:0 12px 28px #80525d10;border-color:#d9aeb7}
+.back-top{position:fixed;right:18px;bottom:18px;z-index:15;width:42px;height:42px;border:1px solid #e5c7cd;border-radius:50%;background:#fffaf4eF;color:#966673;font-size:22px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s;box-shadow:0 5px 20px #80525d18}.back-top.visible{opacity:1;pointer-events:auto;transform:none}
+.lightbox{position:fixed;inset:0;z-index:50;background:#291b20ed;display:none;place-items:center;padding:55px 18px}.lightbox.open{display:grid;animation:fadeIn .25s}.lightbox img{max-width:min(100%,900px);max-height:82vh;object-fit:contain;border:5px solid #fff8;border-radius:3px;box-shadow:0 20px 80px #0006}.lightbox-close{position:absolute;right:22px;top:12px;border:0;background:none;color:white;font-size:38px;cursor:pointer}.toast{position:fixed;left:50%;bottom:22px;z-index:60;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#704e58;color:#fff;padding:11px 17px;border-radius:99px;font-size:12px;box-shadow:0 8px 25px #3c202933;transition:.3s;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}.footer-note{font-family:'Playfair Display',serif;font-size:14px;font-style:italic;letter-spacing:0;margin:10px 0 0;color:#bd929b}
+@media(max-width:650px){.intro-card{padding:32px 22px}.back-top{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-on-scroll{opacity:1;transform:none}.intro-screen{transition:none}}
+
+
+/* Dreamier sparkle layer */
+.sparkle-field{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.sparkle{position:absolute;display:block;width:var(--s);height:var(--s);left:var(--x);top:var(--y);opacity:0;
+  background:radial-gradient(circle,#fff 0 18%,#ffeaf0 28%,#e9b7c4 48%,transparent 72%);
+  border-radius:50%;filter:drop-shadow(0 0 5px #e7aebe) drop-shadow(0 0 11px #f6d3dc);
+  animation:twinkle var(--d) ease-in-out var(--delay) infinite}
+.sparkle:before,.sparkle:after{content:"";position:absolute;left:50%;top:50%;background:#fff8fb;transform:translate(-50%,-50%);border-radius:99px}
+.sparkle:before{width:2px;height:calc(var(--s)*2.8);box-shadow:0 0 5px #fff}
+.sparkle:after{height:2px;width:calc(var(--s)*2.8);box-shadow:0 0 5px #fff}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.35) rotate(0)}45%{opacity:var(--o);transform:scale(1.15) rotate(45deg)}65%{opacity:.25;transform:scale(.7) rotate(90deg)}}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 20%,#fff5 45%,transparent 58%);transform:translateX(-120%);animation:softShimmer 8s ease-in-out 2s infinite}
+@keyframes softShimmer{0%,65%{transform:translateX(-120%)}90%,100%{transform:translateX(120%)}}
+.pill{box-shadow:0 5px 18px #d7a6b31a}
+.pill:hover{box-shadow:0 8px 24px #d7a6b34d}
+@media(prefers-reduced-motion:reduce){.sparkle,.hero:after{animation:none;opacity:.25}}
+
+</style></head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="sparkle-field" id="sparkleField" aria-hidden="true"></div>
+<div class="intro-screen" id="introScreen" role="dialog" aria-modal="true" aria-label="A letter for Koyaaaaaaaa">
+  <div class="intro-card"><div class="intro-sparkle">✧　♡　✧</div><div class="envelope" aria-hidden="true"><div class="envelope-flap"></div><div class="envelope-heart">♡</div></div><p class="eyebrow">A little something, made with love</p><h2>For my favourite person</h2><p>Across every kilometre, this little surprise is yours.</p><button class="pill" id="openLetter">Open your letter ♡</button></div>
+</div>
+<div class="ambient-hearts" id="ambientHearts" aria-hidden="true"></div>
+<header class="hero"><span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">✧</span><span class="float f4">♡</span><div><div class="eyebrow">A little corner of the internet, just for you</div><div class="heart">♡</div><h1>For <em>koyaaaaaaaa</em></h1><p class="subtitle">Different places, one heart. No distance can change that. ♡</p><button class="pill" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button></div></header>
+<section id="letter" class="center"><div class="section-tag">Across every kilometre, from my heart</div><h2>Even when kilometres keep us apart</h2><p class="intro">For the days I cannot hold your hand, I hope this little corner makes you feel close to me. ♡</p><div class="letter-wrap"><div class="letter">My dearest koyaaaaaaaa,
+
+I wish I could be there beside you right now — to hold your hand, steal a hug, look into your eyes and tell you all of this in person. Until that day, let these words travel every kilometre between us.
+
+Long distance is not always easy. There are calls we wish could last longer, moments when we miss each other a little extra, and hugs we have to save for later. But even from far away, you are part of my everyday life. You are the person I want to tell my little stories to, laugh with, and keep choosing.
+
+Thank you for making the distance feel worth crossing. I am proud of us, grateful for every call and message, and excited for all the memories we have not made in person yet.
+
+Happy anniversary, my love. Different places, same team. One day, there will be no screen between our hugs. Until then, I am yours — across every kilometre. ♡</div><div class="signature">Your person, in every time zone ♡</div></div></section>
+<section class="center"><div class="section-tag">Our little universe, near or far</div><h2>Memories that travel with us</h2><p class="intro">Add screenshots from calls, selfies, visits, silly snaps or any little moment that feels like us. Tap a frame to choose a picture from your device.</p><div class="memories"><label class="memory"><span class="hint">A moment I replay<small>tap to add a photo +</small></span><input type="file" accept="image/*" onchange="addPhoto(this)"><img alt="Our memory"></label><label class="memory"><span class="hint">My favourite video-call smile<small>tap to add a photo +</small></span><input type="file" accept="image/*" onchange="addPhoto(this)"><img alt="Our memory"></label><label class="memory"><span class="hint">The day we met · 30 November<small>tap to add a photo +</small></span><input type="file" accept="image/*" onchange="addPhoto(this)"><img alt="Our memory"></label></div></section>
+<section class="center"><div class="section-tag">For the days the distance feels long</div><h2>A few things distance cannot change</h2><p class="intro">A reminder that being far apart never means being less loved.</p><div class="reasons"><div class="reason"><b>01 · Your voice</b>Even through a phone, it makes my day feel softer.</div><div class="reason"><b>02 · Your effort</b>Every call, message and little check-in means the world.</div><div class="reason"><b>03 · Our patience</b>We keep showing up for each other, one day at a time.</div><div class="reason"><b>04 · Our future</b>All the ordinary days we will finally get to share side by side.</div></div></section>
+<section class="center"><div class="section-tag">A little long-distance date idea</div><h2>Until our next hug ♡</h2><p class="intro">Pick a tiny date-night idea for the next time we're both free. Distance can have the kilometres; we still get the moments.</p><div class="reasons"><button class="reason" onclick="dateIdea('Pick the same movie, press play together, and stay on call. 🍿')"><b>01 · Movie night</b>Same film, same time, one call.</button><button class="reason" onclick="dateIdea('Order each other a surprise snack or make the same recipe together. 🍓')"><b>02 · Snack date</b>Eat together, even from different kitchens.</button><button class="reason" onclick="dateIdea('Make a playlist of songs that remind you of each other. 🎧')"><b>03 · Shared playlist</b>Add songs to your little soundtrack.</button><button class="reason" onclick="dateIdea('Dress up, video call, and ask each other three fun questions. ✨')"><b>04 · Video-call date</b>Make an ordinary evening feel special.</button></div><div class="hidden-note show" id="dateIdea">Tap an idea and let's plan it together ♡</div></section>
+<div class="surprise"><div class="section-tag">A hug, delivered through the screen</div><h2>Close your eyes for a second ♡</h2><p>Imagine the biggest hug from me. The kind that says everything I cannot fit into a message.</p><button class="pill" onclick="reveal()">Send me a thousand hugs 💗</button><div class="hidden-note" id="note">If I had to do it all over again, I'd still find my way to you. I'd still choose you — through every call that drops, every goodbye at the station, every countdown until we meet again. One day, no screen, no distance. Just us. ♡</div><div class="datebox">The day our story began <input id="anniversary" type="date" onchange="saveDate()"><div class="counter" id="counter">Add our date to count our days together ♡</div></div></div>
+<footer>kilometres APART · CLOSE AT HEART · MADE FOR KOYAAAAAAAA ♡<p class="footer-note">A little reminder: you are loved, in every time zone.</p></footer>
+<button class="back-top" id="backTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" onclick="closeLightbox(event)"><button class="lightbox-close" aria-label="Close photo" onclick="closeLightbox(event)">×</button><img id="lightboxImage" alt="A shared memory"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+function addPhoto(input){const file=input.files&&input.files[0];if(!file)return;const img=input.parentElement.querySelector('img');img.src=URL.createObjectURL(file);img.style.display='block';input.parentElement.querySelector('.hint').style.display='none'}
+function reveal(){document.getElementById('note').classList.add('show');for(let i=0;i<28;i++){const p=document.createElement('span');p.className='petal';p.textContent=['♡','✿','♥','✧'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.animationDelay=Math.random()*.9+'s';p.style.fontSize=(14+Math.random()*16)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),5000)}}
+function saveDate(){const val=document.getElementById('anniversary').value;if(!val)return;const d=new Date(val+'T00:00:00');const today=new Date();today.setHours(0,0,0,0);const days=Math.floor((today-d)/86400000);const out=document.getElementById('counter');if(days>=0)out.textContent=days+' beautiful day'+(days===1?'':'s')+' of choosing each other ♡';else out.textContent='Our story begins in '+Math.abs(days)+' day'+(Math.abs(days)===1?'':'s')+' ♡'}
+function dateIdea(message){document.getElementById('dateIdea').textContent=message}
+
+// Intro envelope, gentle ambient motion, scroll reveals and photo lightbox.
+const introScreen=document.getElementById('introScreen');
+document.getElementById('openLetter').addEventListener('click',()=>{introScreen.classList.add('closed');document.body.style.overflow='';toast('A little love, just for you ♡');});
+document.body.style.overflow='hidden';
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduceMotion){
+  const ambient=document.getElementById('ambientHearts');
+  const makeHeart=()=>{if(document.hidden)return;const h=document.createElement('span');h.className='ambient-heart';h.textContent=['♡','✧','♥'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'%';h.style.fontSize=(12+Math.random()*13)+'px';const duration=13+Math.random()*10;h.style.animationDuration=duration+'s';ambient.appendChild(h);setTimeout(()=>h.remove(),duration*1000)};
+  for(let i=0;i<7;i++)setTimeout(makeHeart,i*900);setInterval(makeHeart,2200);
+}
+
+// Soft, ever-changing starlight across the page.
+if(!reduceMotion){
+  const field=document.getElementById('sparkleField');
+  const sparkleCount=42;
+  for(let i=0;i<sparkleCount;i++){
+    const star=document.createElement('i');
+    star.className='sparkle';
+    star.style.setProperty('--x',(Math.random()*100)+'%');
+    star.style.setProperty('--y',(Math.random()*100)+'%');
+    star.style.setProperty('--s',(3+Math.random()*5)+'px');
+    star.style.setProperty('--d',(2.2+Math.random()*4.5)+'s');
+    star.style.setProperty('--delay',(-Math.random()*6)+'s');
+    star.style.setProperty('--o',(0.35+Math.random()*.55));
+    field.appendChild(star);
+  }
+  // A small burst of glitter when the visitor taps or clicks.
+  document.addEventListener('pointerdown',event=>{
+    for(let i=0;i<9;i++){
+      const bit=document.createElement('i');
+      bit.className='sparkle';
+      bit.style.left=(event.clientX-3+(Math.random()*54-27))+'px';
+      bit.style.top=(event.clientY-3+(Math.random()*54-27))+'px';
+      bit.style.setProperty('--s',(3+Math.random()*5)+'px');
+      bit.style.setProperty('--d','850ms');
+      bit.style.setProperty('--delay','0s');
+      bit.style.setProperty('--o','.95');
+      bit.style.animation='twinkle 850ms ease-out forwards';
+      field.appendChild(bit);
+      setTimeout(()=>bit.remove(),900);
+    }
+  },{passive:true});
+}
+
+const revealTargets=document.querySelectorAll('section,.surprise');
+revealTargets.forEach(el=>el.classList.add('reveal-on-scroll'));
+if('IntersectionObserver' in window&&!reduceMotion){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});revealTargets.forEach(el=>observer.observe(el));}else revealTargets.forEach(el=>el.classList.add('visible'));
+function updateScrollUI(){const max=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('scrollProgress').style.width=(max>0?window.scrollY/max*100:0)+'%';document.getElementById('backTop').classList.toggle('visible',window.scrollY>500)}
+window.addEventListener('scroll',updateScrollUI,{passive:true});updateScrollUI();
+document.querySelectorAll('.memory img').forEach(img=>img.addEventListener('click',()=>{if(!img.src)return;document.getElementById('lightboxImage').src=img.src;document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden'}));
+function closeLightbox(event){if(event.target.id==='lightbox'||event.target.classList.contains('lightbox-close')){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow=introScreen.classList.contains('closed')?'':'hidden'}}
+document.addEventListener('keydown',event=>{if(event.key==='Escape'){document.getElementById('lightbox').classList.remove('open');if(introScreen.classList.contains('closed'))document.body.style.overflow=''}});
+let toastTimer;function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
+
+</script></body></html>
